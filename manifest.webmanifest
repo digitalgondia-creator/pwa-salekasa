@@ -6,7 +6,7 @@
   "dir": "auto",
   "lang": "mr-IN",
   "orientation": "portrait",
-  "start_url": "https://digitalsalekasa.blogspot.com/?utm_source=homescreen",
+  "start_url": "https://digitalsalekasa.blogspot.com/",
   "scope": "https://digitalsalekasa.blogspot.com/",
   "display": "standalone",
   "prefer_related_applications": false,
@@ -81,7 +81,7 @@
       "name": "ताजी बातमी (News)",
       "short_name": "बातमी",
       "description": "सालेकसा व परिसरातील ताज्या घडामोडी",
-      "url": "https://digitalsalekasa.blogspot.com/search/label/news?utm_source=homescreen",
+      "url": "https://digitalsalekasa.blogspot.com/search/label/news",
       "icons": [
         {
           "src": "icons/android-chrome-96x96.png",
@@ -93,7 +93,7 @@
       "name": "रोजगार व नोकऱ्या (Jobs)",
       "short_name": "नोकऱ्या",
       "description": "सालेकसा व गोंदिया जिल्ह्यातील जॉब्स",
-      "url": "https://digitalsalekasa.blogspot.com/search/label/Jobs?utm_source=homescreen",
+      "url": "https://digitalsalekasa.blogspot.com/search/label/Jobs",
       "icons": [
         {
           "src": "icons/android-chrome-96x96.png",
@@ -105,7 +105,7 @@
       "name": "सरकारी योजना (Schemes)",
       "short_name": "योजना",
       "description": "लाडकी बहीण, शेतकरी व विद्यार्थी योजना",
-      "url": "https://digitalsalekasa.blogspot.com/search/label/Schemes?utm_source=homescreen",
+      "url": "https://digitalsalekasa.blogspot.com/search/label/Schemes",
       "icons": [
         {
           "src": "icons/android-chrome-96x96.png",
@@ -117,7 +117,7 @@
       "name": "एसटी बस वेळापत्रक (ST Bus)",
       "short_name": "एसटी बस",
       "description": "सालेकसा बस स्टँड सर्व बसेसचे थेट वेळापत्रक",
-      "url": "https://digitalsalekasa.blogspot.com/p/salekasa-bus-timetable.html?utm_source=homescreen",
+      "url": "https://digitalsalekasa.blogspot.com/p/salekasa-bus-timetable.html",
       "icons": [
         {
           "src": "icons/android-chrome-96x96.png",
